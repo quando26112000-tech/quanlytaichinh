@@ -1,0 +1,1321 @@
+date,type,amount,category,note,wallet,user_id
+2026-01-01,income,256800000,Khác,Assets - Others,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-01,expense,1000000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-01,expense,2000000,Vay & Cho vay,Assets - Lend money,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-01,expense,16400000,Vay & Cho vay,Assets - Lend money,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-01,expense,50000000,Vay & Cho vay,Assets - Lend money,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-01,income,1000000,Vay & Cho vay,Liabilities - Borrow money,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-01,expense,188400000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-01,income,188400000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-02,income,15000000,Vay & Cho vay,Liabilities - Borrow money,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-02,expense,15000000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-02,income,15000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-15,income,5000000,Khác,Income - Others,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-16,expense,15000000,Vay & Cho vay,Liabilities - Repay debt,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-16,income,81500000,Khác,Income - Others,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-16,expense,1500000,Quà tặng,Expenses - Gifts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-16,expense,35000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-16,expense,1000000,Vay & Cho vay,Liabilities - Repay debt,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-16,expense,140000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-16,expense,78000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-16,expense,115000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-16,expense,124000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-16,expense,28000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-17,income,2000000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-17,income,65000000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-17,expense,65000000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-17,income,2200000,Khác,Income - Others,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-17,expense,2000000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-17,expense,960000,Khác,Expenses - Untitled,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-17,expense,50000,Nhà cửa,Expenses - Mobile,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-17,expense,140000,Du lịch,Expenses - Travel,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-17,income,3000000,Khác,Income - Others,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-18,expense,35000,Du lịch,Expenses - Travel,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-18,expense,25000,Du lịch,Expenses - Travel,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-18,income,112,Khác,Income - Others,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-19,expense,45000,Du lịch,Expenses - Travel,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-19,expense,590000,Du lịch,Expenses - Travel,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-19,expense,78000,Du lịch,Expenses - Travel,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-19,income,50000,Khác,Income - Others,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-19,expense,30000000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-19,income,30000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-20,expense,35000,Du lịch,Expenses - Travel,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-20,expense,30000,Du lịch,Expenses - Travel,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-20,expense,64000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-20,expense,54000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-21,expense,20000,Du lịch,Expenses - Travel,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-21,expense,17000,Du lịch,Expenses - Travel,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-21,expense,1310200,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-21,expense,90000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-21,expense,97000,Du lịch,Expenses - Travel,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-21,expense,107000,Du lịch,Expenses - Travel,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-21,expense,50000,Du lịch,Expenses - Travel,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-22,expense,65000,Du lịch,Expenses - Travel,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-22,expense,800000,Du lịch,Expenses - Travel,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-22,expense,342000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-23,expense,44000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-23,expense,80000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-23,expense,21000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-24,income,10,Khác,Income - Others,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-24,expense,20000,Chuyển khoản nội bộ,Assets - Between Accounts,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-24,expense,107000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-24,income,20000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-24,expense,70000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-24,expense,976000,Du lịch,Expenses - Travel,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-24,expense,19000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-28,expense,500000,Quà tặng,Expenses - Gifts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-29,expense,30000000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-01-29,income,30000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-02-01,income,459,Khác,Income - Others,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-02-05,income,20989,Khác,Income - Others,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-02-09,expense,4000000,Quà tặng,Expenses - Gifts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-02-13,income,1000000,Khác,Income - Others,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-02-18,expense,400000,Quà tặng,Expenses - Gifts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-02-22,income,120,Khác,Income - Others,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-02-24,income,1,Khác,Income - Others,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-01,income,31,Khác,Income - Others,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-05,income,1224,Khác,Income - Others,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-06,expense,1000000,Vay & Cho vay,Assets - Lend money,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-07,expense,20000,Nhà cửa,Expenses - Mobile,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-07,expense,250000,Di chuyển,Expenses - Transportation,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-07,expense,50000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-07,expense,300000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-08,income,33015,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-08,expense,33015,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-08,income,1300000,Khác,Income - Others,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-08,expense,50000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-08,expense,500000,Khác,Expenses - Untitled,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-08,expense,100000,Nhà cửa,Expenses - Mobile,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-09,expense,500000,Quà tặng,Expenses - Gifts,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-09,expense,20000,Ăn uống,Expenses - Foods&Drinks,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-09,expense,198000,Mua sắm,Expenses - Household&Personal care,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-09,expense,38000,Khác,Expenses - Untitled,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-09,expense,3000,Khác,Expenses - Untitled,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-09,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-09,income,11135000,Khác,Income - Others,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-10,income,5113500,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-10,expense,5113500,Chuyển khoản nội bộ,Assets - Between Accounts,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-10,expense,50000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-10,expense,70000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-10,expense,100000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-10,expense,114000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-11,expense,40000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-11,expense,29000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-11,expense,35000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-11,income,1287,Khác,Income - Others,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-12,expense,100000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-12,expense,50000,Di chuyển,Expenses - Transportation,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-12,expense,60000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-12,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-13,expense,30000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-13,expense,17000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-13,expense,14000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-13,expense,35000,Ăn uống,Expenses - Foods&Drinks,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-15,expense,50000,Di chuyển,Expenses - Transportation,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-15,expense,25000,Ăn uống,Expenses - Foods&Drinks,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-15,expense,94000,Khác,Expenses - Untitled,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-16,expense,25000,Ăn uống,Expenses - Foods&Drinks,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-16,income,180000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-16,income,270000,Ăn uống,Expenses - Foods&Drinks,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-16,expense,69000,Sức khỏe,Expenses - Healthcare,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-16,expense,285000,Ăn uống,Expenses - Foods&Drinks,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-16,expense,23000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-16,expense,1500000,Chuyển khoản nội bộ,Assets - Between Accounts,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-16,expense,810000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-16,income,1500000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-17,expense,673890,Du lịch,Expenses - Travel,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-17,expense,653800,Du lịch,Expenses - Travel,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-17,expense,377000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-17,expense,14000,Du lịch,Expenses - Travel,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-18,income,484000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-18,expense,140000,Du lịch,Expenses - Travel,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-18,expense,90000,Du lịch,Expenses - Travel,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-18,expense,1525940,Khác,Expenses - Untitled,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-18,expense,427000,Du lịch,Expenses - Travel,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-18,expense,420000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-18,income,1000000,Du lịch,Expenses - Travel,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-18,expense,800000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-18,expense,598000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-19,expense,220000,Du lịch,Expenses - Travel,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-19,income,84000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-19,expense,54000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-19,expense,114000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-19,income,38000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-19,expense,35000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-19,expense,301000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-19,expense,16785,Du lịch,Expenses - Travel,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-19,expense,77000,Du lịch,Expenses - Travel,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-19,income,515000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-19,expense,78000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-19,expense,14000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-19,expense,272160,Du lịch,Expenses - Travel,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-23,expense,683000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-23,expense,492000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-23,expense,120000,Ăn uống,Expenses - Foods&Drinks,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-23,expense,75000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-23,expense,30000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-23,expense,50000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-23,income,52,Khác,Income - Others,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-23,expense,1000000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-23,income,1000000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-24,expense,230000,Du lịch,Expenses - Travel,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-24,expense,1500000,Khác,Expenses - Untitled,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-24,expense,259000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-24,expense,48000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-25,expense,302000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-25,income,163,Khác,Income - Others,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-25,expense,140000,Du lịch,Expenses - Travel,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-26,expense,1306000,Khác,Expenses - Untitled,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-26,expense,14366,Khác,Expenses - Untitled,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-26,expense,1400000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-26,income,1400000,Chuyển khoản nội bộ,Assets - Between Accounts,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-31,expense,300000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-31,expense,680000,Ăn uống,Expenses - Foods&Drinks,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-31,expense,71000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-31,expense,172879,Khác,Expenses - Untitled,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-31,expense,195000,Di chuyển,Expenses - Transportation,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-03-31,income,1000000,Khác,Income - Others,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-01,income,123000,Khác,Income - Others,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-01,income,6400000,Khác,Income - Others,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-01,income,10000000,Khác,Income - Others,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-01,expense,16000,Di chuyển,Expenses - Transportation,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-01,income,1,Khác,Income - Others,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-01,expense,14000,Di chuyển,Expenses - Transportation,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-01,expense,31000,Di chuyển,Expenses - Transportation,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-01,expense,30000,Ăn uống,Expenses - Foods&Drinks,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-01,expense,90000,Nhà cửa,Expenses - Mobile,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-01,expense,54000,Di chuyển,Expenses - Transportation,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-02,expense,10600000,Khác,Expenses - Untitled,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-02,expense,120000,Mua sắm,Expenses - Household&Personal care,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-02,expense,50000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-02,expense,30000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-02,expense,19000,Di chuyển,Expenses - Transportation,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-02,expense,25000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-02,expense,61000,Di chuyển,Expenses - Transportation,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-03,expense,50000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-03,expense,945000,Mua sắm,Expenses - Household&Personal care,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-03,expense,1490000,Mua sắm,Expenses - Household&Personal care,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-03,expense,95200,Mua sắm,Expenses - Household&Personal care,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-03,expense,91000,Mua sắm,Expenses - Household&Personal care,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-03,income,1000000,Vay & Cho vay,Liabilities - Borrow money,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-03,expense,25000,Ăn uống,Expenses - Foods&Drinks,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-04,income,5000000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-04,expense,25000,Ăn uống,Expenses - Foods&Drinks,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-04,expense,30000,Ăn uống,Expenses - Foods&Drinks,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-04,expense,1500000,Nhà cửa,Expenses - Rent-housing,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-04,expense,5000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-05,expense,25000,Ăn uống,Expenses - Foods&Drinks,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-05,expense,35000,Mua sắm,Expenses - Household&Personal care,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-05,expense,50000,Mua sắm,Expenses - Household&Personal care,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-05,income,846667,Nhà cửa,Expenses - Rent-housing,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-05,expense,42000,Di chuyển,Expenses - Transportation,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-05,expense,520000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-05,expense,3000000,Nhà cửa,Expenses - Rent-housing,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-05,expense,15000,Mua sắm,Expenses - Household&Personal care,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-05,expense,232720,Mua sắm,Expenses - Household&Personal care,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-05,expense,1000000,Nhà cửa,Expenses - Rent-housing,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-06,expense,25000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-06,expense,50000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-06,expense,30000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-07,expense,17000,Ăn uống,Expenses - Foods&Drinks,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-07,expense,20000,Ăn uống,Expenses - Foods&Drinks,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-07,expense,30000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-08,expense,25000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-08,expense,30000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-08,income,1560,Khác,Income - Others,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-09,expense,25000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-09,expense,30000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-09,expense,97000,Sức khỏe,Expenses - Healthcare,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-10,expense,30000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-10,expense,25000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-10,expense,15000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-10,expense,70000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-11,income,1000000,Vay & Cho vay,Liabilities - Borrow money,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-12,expense,101000,Mua sắm,Expenses - Household&Personal care,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-12,expense,12000,Mua sắm,Expenses - Household&Personal care,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-12,expense,25000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-12,expense,15000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-12,expense,6000,Mua sắm,Expenses - Household&Personal care,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-12,expense,18000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-12,expense,608099,Mua sắm,Expenses - Household&Personal care,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-12,expense,70190,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-12,expense,42000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-12,expense,313000,Mua sắm,Expenses - Household&Personal care,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-12,expense,65000,Mua sắm,Expenses - Household&Personal care,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-13,expense,32000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-13,expense,14000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-13,expense,24000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-14,expense,70000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-15,expense,16000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-15,expense,95076,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-15,expense,18000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-15,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-15,expense,80000,Mua sắm,Expenses - Household&Personal care,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-16,expense,87000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-16,expense,10000,Mua sắm,Expenses - Household&Personal care,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-16,expense,5000,Mua sắm,Expenses - Household&Personal care,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-16,expense,9000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-17,expense,100000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-17,expense,6000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-17,expense,12000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-17,expense,30000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-17,expense,120000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-19,expense,41678,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-19,expense,23000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-20,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-20,expense,18000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-20,income,52,Khác,Income - Others,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-21,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-21,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-21,expense,26000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-21,expense,1000000,Vay & Cho vay,Liabilities - Repay debt,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-22,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-22,expense,39000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-22,income,70000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-22,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-22,expense,58000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-22,expense,33795,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-22,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-22,expense,50000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-24,expense,70000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-24,income,69,Khác,Income - Others,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-25,expense,30000,Ăn uống,Expenses - Foods&Drinks,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-25,income,64000,Ăn uống,Expenses - Foods&Drinks,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-26,expense,12000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-28,expense,29000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-28,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-28,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-29,expense,3000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-30,expense,600000,Vay & Cho vay,Liabilities - Repay debt,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-30,income,600000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-30,expense,600000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-30,income,3244,Khác,Income - Others,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-30,expense,60000,Mua sắm,Expenses - Household&Personal care,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-30,expense,45000,Mua sắm,Expenses - Household&Personal care,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-30,income,70000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-30,expense,103000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-04-30,expense,39993,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-01,expense,500000,Khác,Expenses - Untitled,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-01,expense,58000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-01,income,35000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-01,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-01,income,35000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-01,expense,400000,Vay & Cho vay,Liabilities - Repay debt,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-01,expense,70000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-01,expense,860180,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-01,income,10044400,Lương,Income - Salary,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-01,expense,106000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-02,expense,11000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-03,expense,6000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-03,expense,51000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-03,expense,42000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-04,income,3000000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-04,expense,3000000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-04,expense,23000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-04,expense,1200000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-04,income,1200000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-05,expense,3070000,Nhà cửa,Expenses - Rent-housing,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-05,expense,180000,Nhà cửa,Expenses - Electricity,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-05,expense,70000,Nhà cửa,Expenses - Water,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-05,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-05,expense,230000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-05,expense,70000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-05,expense,90000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-05,income,125000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-05,income,115000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-05,income,75000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-06,expense,5000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-06,expense,679380,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-06,expense,30000,Mua sắm,Expenses - Household&Personal care,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-06,expense,50000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-07,expense,70000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-08,expense,23000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-08,expense,30000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-08,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-08,income,3000,Khác,Assets - Others,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-09,expense,10000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-10,expense,44000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-10,expense,51000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-10,expense,27000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-12,expense,5000,Di chuyển,Expenses - Transportation,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-12,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-12,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-13,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-13,expense,3000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-13,expense,6000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-14,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-14,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-15,expense,70000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-16,expense,105000,Du lịch,Expenses - Travel,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-16,expense,10000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-17,expense,183000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-17,expense,105000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-17,expense,100000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-17,expense,70000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-17,expense,141015,Mua sắm,Expenses - Shopping/Entertainment,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-17,expense,550000,Nhà cửa,Expenses - Mobile,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-17,expense,19000,Du lịch,Expenses - Travel,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-17,expense,10000,Du lịch,Expenses - Travel,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-17,expense,78000,Du lịch,Expenses - Travel,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-17,expense,56000,Du lịch,Expenses - Travel,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-17,expense,11200,Du lịch,Expenses - Travel,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-17,income,22,Khác,Assets - Others,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-17,income,1000000,Chuyển khoản nội bộ,Assets - Between Accounts,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-17,expense,1000000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-17,expense,170000,Du lịch,Expenses - Travel,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-18,expense,66000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-18,expense,25000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-18,income,17000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-18,income,16000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-19,expense,25000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-19,expense,35000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-19,income,1400000,Du lịch,Expenses - Travel,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-20,income,3156,Khác,Assets - Others,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-20,expense,7000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-20,expense,989000,Du lịch,Expenses - Travel,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-20,expense,16000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-20,expense,25000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-20,expense,15000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-21,expense,8600000,Chuyển khoản nội bộ,Assets - Between Accounts,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-21,income,8600000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-21,expense,1000000,Vay & Cho vay,Assets - Lend money,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-21,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-22,expense,8000000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-22,income,8000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-22,expense,52000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-23,income,1500000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-23,expense,1500000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-23,expense,30000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-23,expense,455889,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-23,income,10000,Khác,Assets - Unknown,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-24,expense,15000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-24,expense,14000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-24,income,169,Khác,Assets - Others,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-24,expense,7000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-24,expense,30000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-25,expense,70000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-25,expense,25000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-25,expense,17000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-25,expense,18000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-26,expense,500000,Chuyển khoản nội bộ,Assets - Between Accounts,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-26,income,500000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-26,expense,28000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-28,expense,44000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-28,expense,8000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-28,income,1000000,Vay & Cho vay,Assets - Collect debt,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-29,expense,20000,Di chuyển,Expenses - Transportation,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-29,expense,45000,Di chuyển,Expenses - Transportation,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-29,expense,22000,Di chuyển,Expenses - Transportation,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-30,expense,25000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-30,expense,23000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-05-31,income,69,Khác,Income - Others,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-01,income,9999900,Lương,Income - Salary,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-01,expense,280000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-01,expense,14000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-01,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-02,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-02,expense,40000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-02,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-02,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-03,expense,13000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-04,expense,17000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-05,expense,17000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-05,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-05,expense,528361,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-05,expense,26000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-05,expense,5000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-05,expense,70000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-05,expense,120000,Mua sắm,Expenses - Household&Personal care,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-07,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-07,expense,100000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-07,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-08,income,55000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-08,expense,10000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-08,expense,42000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-09,expense,3000000,Nhà cửa,Expenses - Rent-housing,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-09,expense,90000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-09,expense,272000,Nhà cửa,Expenses - Electricity,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-09,expense,70000,Nhà cửa,Expenses - Water,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-09,expense,25000000,Vay & Cho vay,Assets - Lend money,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-09,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-09,expense,87000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-09,expense,87000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-09,expense,362000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-09,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-09,expense,200000,Quà tặng,Expenses - Gifts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-11,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-11,expense,10000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-12,expense,168182,Mua sắm,Expenses - Household&Personal care,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-12,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-12,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-12,expense,50000,Di chuyển,Expenses - Transportation,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-13,expense,14000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-13,income,1000000,Vay & Cho vay,Assets - Collect debt,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-14,expense,12000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-14,expense,10000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-14,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-14,expense,35000000,Chuyển khoản nội bộ,Assets - Between Accounts,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-14,income,35000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-15,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-15,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-15,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-17,income,450000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-17,expense,659529,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-17,expense,10000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-19,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-19,expense,5000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-19,expense,26000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-20,expense,10000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-20,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-20,expense,25000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-20,expense,591021,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-21,expense,17000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-21,expense,22000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-22,expense,10000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-23,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-23,income,319,Khác,Income - Others,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-23,expense,14000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-23,expense,17000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-23,expense,29000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-24,income,107,Khác,Income - Others,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-24,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-25,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-25,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-25,expense,70000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-25,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-26,expense,33000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-26,income,2676,Khác,Income - Others,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-27,expense,2000000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-27,income,2000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-28,expense,10000000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-28,income,10000000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-28,expense,22000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-28,expense,17000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-29,income,75000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-29,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-29,expense,117000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-29,expense,5000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-06-30,expense,50000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-01,expense,16000,Mua sắm,Expenses - Household&Personal care,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-01,expense,40000,Mua sắm,Expenses - Household&Personal care,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-01,expense,575801,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-01,income,12536000,Lương,Income - Salary,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-01,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-02,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-02,expense,70000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-03,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-03,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-03,expense,10000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-04,expense,22000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-04,expense,60000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-04,expense,611741,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-04,expense,500000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-04,income,500000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-05,expense,7000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-07,expense,425000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-07,expense,3070000,Nhà cửa,Expenses - Rent-housing,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-07,expense,196000,Nhà cửa,Expenses - Electricity,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-07,expense,70000,Nhà cửa,Expenses - Water,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-07,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-08,income,38000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-08,expense,152000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-08,expense,50000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-09,expense,45000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-09,expense,50000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-09,income,30000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-09,expense,90000,Nhà cửa,Expenses - Mobile,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-09,income,63000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-10,expense,50000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-10,income,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-10,expense,50000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-10,income,215000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-11,income,35000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-11,expense,328291,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-11,expense,70000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-11,expense,500000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-11,income,500000,Chuyển khoản nội bộ,Assets - Between Accounts,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-12,expense,22000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-12,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-14,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-14,expense,450000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-14,expense,66000,Di chuyển,Expenses - Transportation,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-15,expense,61000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-15,expense,88000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-16,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-16,income,75000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-17,expense,15000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-18,expense,103000,Du lịch,Expenses - Travel,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-18,expense,20000,Du lịch,Expenses - Travel,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-18,expense,130000,Du lịch,Expenses - Travel,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-19,income,304,Khác,Assets - Others,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-19,expense,92000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-20,expense,70000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-20,income,19000,Khác,Expenses - Unknown,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-20,expense,9987,Khác,Expenses - Unknown,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-21,expense,70000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-21,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-21,expense,150000,Mua sắm,Expenses - Household&Personal care,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-21,expense,42000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-23,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-24,income,193,Khác,Income - Others,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-24,expense,31000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-24,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-24,expense,48000,Quà tặng,Expenses - Gifts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-24,expense,30000,Mua sắm,Expenses - Household&Personal care,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-25,expense,423050,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-25,expense,10000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-26,income,4000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-26,income,28,Khác,Assets - Others,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-26,expense,22000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-26,expense,4000000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-27,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-27,expense,200000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-28,expense,100000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-28,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-28,income,75000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-28,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-28,expense,107000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-28,income,36000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-29,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-29,income,35000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-29,income,105000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-29,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-30,expense,65000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-30,expense,70000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-31,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-31,expense,190000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-31,expense,78000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-07-31,income,140000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-01,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-01,income,15811400,Lương,Income - Salary,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-02,expense,60000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-02,expense,33000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-02,expense,92000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-02,expense,4000000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-02,income,4000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-03,expense,5000000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-03,income,5000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-04,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-04,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-06,expense,75000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-06,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-06,expense,30000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-06,expense,30000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-07,expense,100000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-07,income,50000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-07,expense,1715000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-08,expense,20000,Ăn uống,Expenses - Foods&Drinks,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-08,expense,750608,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-08,income,2000000,Chuyển khoản nội bộ,Assets - Between Accounts,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-08,expense,2000000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-08,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-08,expense,3000000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-08,expense,188000,Nhà cửa,Expenses - Electricity,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-08,expense,70000,Nhà cửa,Expenses - Water,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-08,expense,3070000,Nhà cửa,Expenses - Rent-housing,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-08,income,3000000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-08,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-09,expense,140000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-09,expense,100000,Nhà cửa,Expenses - Mobile,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-09,expense,17000,Ăn uống,Expenses - Foods&Drinks,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-09,expense,22000,Ăn uống,Expenses - Foods&Drinks,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-10,income,342000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-10,income,179000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-10,expense,147000,Mua sắm,Expenses - Shopping/Entertainment,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-10,expense,114000,Mua sắm,Expenses - Shopping/Entertainment,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-11,expense,6000,Mua sắm,Expenses - Shopping/Entertainment,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-11,expense,360000,Mua sắm,Expenses - Shopping/Entertainment,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-11,expense,260000,Mua sắm,Expenses - Shopping/Entertainment,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-11,income,245000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-11,income,60000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-11,income,90000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-11,income,30000,Mua sắm,Expenses - Shopping/Entertainment,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-11,income,380000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-11,income,38000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-11,income,126000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-11,income,372000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-12,expense,60000,Ăn uống,Expenses - Foods&Drinks,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-12,expense,36000,Ăn uống,Expenses - Foods&Drinks,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-12,expense,9000,Ăn uống,Expenses - Foods&Drinks,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-12,expense,245000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-12,income,25000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-12,expense,70000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-12,income,28000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-13,expense,10000,Ăn uống,Expenses - Foods&Drinks,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-13,expense,20000,Ăn uống,Expenses - Foods&Drinks,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-14,expense,14000,Ăn uống,Expenses - Foods&Drinks,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-14,income,3000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-14,expense,15000,Ăn uống,Expenses - Foods&Drinks,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-14,income,100000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-14,expense,100000,Chuyển khoản nội bộ,Assets - Between Accounts,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-14,income,12000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-15,expense,280000,Mua sắm,Expenses - Household&Personal care,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-16,expense,22000,Mua sắm,Expenses - Shopping/Entertainment,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-16,income,176,Khác,Income - Others,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-16,expense,5400,Ăn uống,Expenses - Foods&Drinks,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-16,expense,27000,Ăn uống,Expenses - Foods&Drinks,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-16,expense,12000,Ăn uống,Expenses - Foods&Drinks,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-17,income,500000,Chuyển khoản nội bộ,Assets - Between Accounts,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-17,expense,500000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-18,expense,239000,Mua sắm,Expenses - Shopping/Entertainment,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-18,expense,50000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-18,expense,350000,Mua sắm,Expenses - Shopping/Entertainment,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-18,expense,50000,Khác,Expenses - Unknown,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-18,expense,205800,Khác,Expenses - Unknown,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-18,expense,10000,Mua sắm,Expenses - Shopping/Entertainment,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-18,expense,90000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-18,expense,400000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-18,income,290000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-18,expense,290000,Chuyển khoản nội bộ,Assets - Between Accounts,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-18,income,390000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-18,expense,390000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-18,income,400000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-18,expense,1130760,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-18,expense,1179000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-19,income,342000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-19,income,210000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-19,income,770000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-19,income,980000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-19,income,49000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-20,expense,26000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-20,expense,100000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-20,expense,80000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-20,expense,58000,Mua sắm,Expenses - Shopping/Entertainment,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-20,expense,20000,Ăn uống,Expenses - Foods&Drinks,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-20,expense,10000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-21,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-21,expense,80000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-22,expense,214000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-22,expense,88000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-22,expense,105000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-22,income,59000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-22,income,55000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-22,expense,30000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-22,income,150000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-22,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-23,expense,40000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-23,expense,50000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-23,expense,375870,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-23,income,150000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-23,income,30000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-23,expense,5000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-24,income,2000000,Chuyển khoản nội bộ,Assets - Between Accounts,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-24,income,250,Khác,Income - Others,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-24,expense,2000000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-24,income,5000000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-24,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-24,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-24,expense,5000000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-25,expense,20000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-25,expense,25000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-25,income,20000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-25,expense,80000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-25,expense,500000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-25,income,500000,Mua sắm,Expenses - Shopping/Entertainment,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-25,income,40000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-25,expense,10000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-26,expense,35000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-26,expense,20600,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-26,expense,40000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-26,expense,1000000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-26,expense,28000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-26,expense,17000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-26,expense,60000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-26,income,20000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-26,expense,110000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-26,expense,20000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-27,expense,1900000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-27,expense,34000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-27,expense,45000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-27,expense,38000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-27,expense,200000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-27,income,30000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-27,expense,40000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-27,income,15000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-27,expense,25000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-28,expense,307000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-28,expense,25000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-28,expense,176000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-28,income,65000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-28,expense,175000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-28,income,15000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-28,expense,80000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-28,income,3500000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-28,expense,3500000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-28,expense,289475,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-28,income,289475,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-28,expense,284000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-28,expense,65000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-29,expense,100000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-29,expense,244000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-29,expense,97000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-29,expense,554000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-29,expense,159000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-30,expense,58000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-30,expense,72000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-30,expense,85000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-30,expense,80000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-30,expense,41000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-31,income,15000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-31,income,120000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-31,income,170000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-31,expense,180000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-31,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-31,income,130000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-08-31,income,3130000,Du lịch,Expenses - Travel,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-01,expense,70000,Di chuyển,Expenses - Transportation,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-01,expense,1956600,Du lịch,Expenses - Travel,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-01,income,15285300,Lương,Income - Salary,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-01,expense,10000000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-01,income,10000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-02,expense,17000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-02,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-02,expense,60000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-02,income,100000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-02,expense,74000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-02,expense,3100000,Chuyển khoản nội bộ,Assets - Between Accounts,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-02,income,3100000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-03,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-03,expense,40000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-04,expense,73893,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-04,expense,155000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-04,expense,50000,Mua sắm,Expenses - Shopping/Entertainment,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-04,expense,50000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-04,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-05,expense,80000,Khác,Expenses - Unknown,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-05,expense,50000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-05,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-05,expense,360739,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-05,expense,20000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-05,expense,66000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-05,expense,17000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-05,expense,130000,Di chuyển,Expenses - Transportation,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-05,expense,100000,Nhà cửa,Expenses - Mobile,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-05,income,135000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-06,expense,3070000,Nhà cửa,Expenses - Rent-housing,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-06,expense,70000,Nhà cửa,Expenses - Water,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-06,expense,212000,Nhà cửa,Expenses - Electricity,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-07,expense,32000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-07,expense,41000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-07,expense,3000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-07,income,3000000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-07,expense,1075000,Mua sắm,Expenses - Shopping/Entertainment,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-07,income,16,Khác,Income - Others,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-08,income,250000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-08,expense,22000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-08,expense,30000,Khác,Expenses - Others,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-08,expense,99000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-08,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-08,income,500000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-09,income,300000,Khác,Income - Others,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-09,expense,75000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-09,expense,51000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-10,income,40000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-10,expense,106000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-10,expense,60000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-10,expense,15000,Ăn uống,Expenses - Foods&Drinks,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-10,income,60000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-11,expense,40000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-11,expense,32764,Ăn uống,Expenses - Foods&Drinks,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-12,expense,40000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-12,expense,180000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-12,expense,70000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-13,expense,17000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-13,expense,54000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-14,expense,55000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-14,income,19,Khác,Income - Others,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-14,expense,10000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-14,expense,15000,Ăn uống,Expenses - Foods&Drinks,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-14,expense,720000,Khác,Expenses - Untitled,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-14,expense,60000,Khác,Expenses - Untitled,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-14,expense,55000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-14,expense,35000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-15,expense,440000,Mua sắm,Expenses - Shopping/Entertainment,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-15,expense,100000,Mua sắm,Expenses - Shopping/Entertainment,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-15,expense,197000,Mua sắm,Expenses - Shopping/Entertainment,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-15,expense,17000,Mua sắm,Expenses - Shopping/Entertainment,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-15,expense,48000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-15,expense,5000,Ăn uống,Expenses - Foods&Drinks,MOMO,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-16,expense,3400000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-16,income,8000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-16,expense,8000000,Chuyển khoản nội bộ,Assets - Between Accounts,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-16,expense,19000,Quà tặng,Expenses - Gifts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-16,expense,85000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-16,expense,230000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-16,expense,200000,Du lịch,Expenses - Travel,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-16,expense,40000,Du lịch,Expenses - Travel,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-16,expense,210000,Du lịch,Expenses - Travel,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-17,income,19,Khác,Assets - Others,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-17,expense,121000,Du lịch,Expenses - Travel,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-17,expense,545000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-17,expense,463000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-18,expense,70000,Du lịch,Expenses - Travel,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-18,expense,120000,Du lịch,Expenses - Travel,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-18,income,1952000,Du lịch,Expenses - Travel,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-18,expense,78000,Du lịch,Expenses - Travel,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-19,income,44000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-19,expense,37000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-19,income,396000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-19,expense,44000,Du lịch,Expenses - Travel,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-20,income,107,Khác,Income - Others,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-20,expense,81000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-20,expense,13000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-20,expense,55000,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-21,expense,424609,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-21,expense,2001000,Du lịch,Expenses - Travel,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-21,income,100000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-21,expense,310000,Du lịch,Expenses - Travel,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-21,income,152000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-21,income,300000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-21,income,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-21,expense,34000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-23,expense,379000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-24,expense,15000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-24,expense,20000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-24,expense,215000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-24,income,71,Khác,Income - Others,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-25,expense,120000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-25,expense,191250,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-25,expense,165000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-25,expense,30000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-25,expense,51000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-25,expense,60000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-26,income,122000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-09-26,income,90000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,expense,115000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,expense,80000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,expense,140000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,expense,8500,Khác,Expenses - Unknown,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,expense,38000,Ăn uống,Expenses - Foods&Drinks,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,expense,179000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,expense,171000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,expense,30000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,expense,15000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,expense,102000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,income,500000,Chuyển khoản nội bộ,Assets - Between Accounts,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,income,32000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,expense,50000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,expense,20000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,expense,25000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,expense,175000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,expense,50000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,expense,65000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,expense,105000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,expense,120000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,income,90000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,income,15355300,Lương,Income - Salary,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-01,expense,500000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-02,income,73000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-02,income,30000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-02,expense,429000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-02,income,45000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-02,income,57000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-03,expense,100000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-03,expense,98000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-04,income,700000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-04,expense,225000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-04,expense,700000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-04,expense,100000,Nhà cửa,Expenses - Mobile,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-04,expense,81000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-04,expense,255485,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-05,expense,15000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-05,expense,5400,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-05,expense,172000,Nhà cửa,Expenses - Electricity,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-05,expense,70000,Nhà cửa,Expenses - Water,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-05,expense,3070000,Nhà cửa,Expenses - Rent-housing,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-06,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-06,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-06,expense,90000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-07,expense,240000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-07,expense,74000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-08,expense,10000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-08,expense,35000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-08,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-09,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-09,expense,60000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-09,expense,70000,Di chuyển,Expenses - Transportation,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-09,expense,51000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-09,income,45000,Khác,Expenses - Untitled,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-09,expense,245000,Khác,Expenses - Untitled,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-10,expense,90000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-10,expense,209000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-10,income,27,Khác,Income - Others,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-10,expense,140000,Di chuyển,Expenses - Transportation,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-10,expense,60000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-10,expense,90000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-10,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-10,expense,50000,Di chuyển,Expenses - Transportation,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-11,expense,69000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-11,expense,65000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-11,expense,42000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-11,expense,155000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-12,expense,70000,Di chuyển,Expenses - Transportation,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-12,expense,45000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-12,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-13,expense,25000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-13,expense,32800,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-15,expense,10000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-15,expense,2510000,Sức khỏe,Expenses - Healthcare,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-15,expense,30000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-15,expense,42000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-15,expense,60000,Di chuyển,Expenses - Transportation,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-15,expense,94000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-16,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-16,expense,5000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-16,expense,82000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-16,income,3500000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-16,expense,50000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-16,income,859000,Chuyển khoản nội bộ,Assets - Between Accounts,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-16,expense,20000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-16,income,859000,Sức khỏe,Expenses - Healthcare,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-16,expense,160000,Mua sắm,Expenses - Shopping/Entertainment,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-16,expense,17000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-16,expense,125000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-16,expense,859000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-17,expense,60000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-17,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-17,expense,1500000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-17,income,1500000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-17,expense,161000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-18,income,25,Khác,Assets - Others,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-19,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-19,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-19,expense,30000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-20,expense,3500000,Khác,Expenses - Untitled,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-20,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-20,expense,80200,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-20,expense,3000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-20,expense,275999,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-20,expense,224898,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-20,expense,60000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-20,income,1300000,Sức khỏe,Expenses - Healthcare,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-21,expense,100000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-21,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-21,expense,150000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-21,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-21,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-21,expense,90000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-21,expense,55000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-21,expense,619920,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-21,expense,70000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-21,expense,79895,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-22,expense,98710,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-22,expense,300000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-22,expense,69000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-22,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-22,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-23,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-23,expense,155000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-23,income,50000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-23,income,51000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-23,income,300000,Thưởng,Income - Bonus,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-24,income,196,Khác,Assets - Others,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-24,income,250000,Khác,Expenses - Untitled,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-24,expense,48000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-24,expense,89000,Di chuyển,Expenses - Transportation,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-24,expense,30000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-24,expense,35000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-24,expense,131000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-24,expense,88000,Di chuyển,Expenses - Transportation,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-24,expense,365000,Sức khỏe,Expenses - Healthcare,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-24,expense,60200,Sức khỏe,Expenses - Healthcare,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-24,expense,91000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-26,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-26,expense,36000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-26,expense,76000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-26,expense,230000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-27,expense,25000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-27,expense,85000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-27,expense,126200,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-28,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-28,expense,12000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-28,expense,140000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-29,expense,27000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-29,expense,69000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-29,expense,28000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-30,expense,70000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-30,expense,15000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-31,expense,200000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-10-31,expense,572000,Ăn uống,Expenses - Foods&Drinks,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-01,expense,75000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-01,expense,30000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-01,expense,90000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-01,expense,110000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-01,expense,2000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-01,income,1000000,Khác,Income - Others,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-01,expense,49000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-01,expense,689000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-01,expense,50000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-01,expense,104000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-01,income,14773600,Lương,Income - Salary,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-01,expense,10000000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-01,income,10000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-01,income,2000000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-01,income,450000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-01,expense,50000,Ăn uống,Expenses - Foods&Drinks,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-01,expense,450000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-02,expense,70000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-02,expense,80000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-02,expense,130000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-02,expense,40000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-02,expense,15000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-02,expense,57000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-02,expense,20000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-04,expense,52000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-05,income,3,Khác,Assets - Others,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-05,expense,220000,Nhà cửa,Expenses - Electricity,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-05,expense,24000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-05,expense,70000,Nhà cửa,Expenses - Water,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-05,expense,70000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-05,expense,10000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-05,expense,3070000,Nhà cửa,Expenses - Rent-housing,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-05,expense,40000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-05,income,24000000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-05,expense,100000,Nhà cửa,Expenses - Mobile,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-05,expense,10000000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-05,income,10000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-05,expense,3000000,Sức khỏe,Expenses - Healthcare,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-05,expense,82000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-05,expense,594000,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-05,expense,55000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-05,expense,78000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-06,income,1000000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-06,expense,21000000,Sức khỏe,Expenses - Healthcare,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-06,expense,1000000,Chuyển khoản nội bộ,Assets - Between Accounts,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-06,expense,1700000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-06,expense,17000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-06,income,1700000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-08,income,3000000,Vay & Cho vay,Liabilities - Borrow money,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-08,expense,3000000,Vay & Cho vay,Liabilities - Lend money,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-08,expense,143000,Mua sắm,Expenses - Shopping/Entertainment,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-08,expense,65000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-09,expense,143000,Di chuyển,Expenses - Transportation,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-10,income,100000,Khác,Assets - Others,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-10,income,80200,Sức khỏe,Expenses - Healthcare,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-10,income,454656,Sức khỏe,Expenses - Healthcare,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-10,income,24000,Khác,Expenses - Unknown,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-10,income,26,Khác,Assets - Others,Vietcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-10,income,23566000,Sức khỏe,Expenses - Healthcare,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-10,expense,25000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-10,expense,1132400,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-11,expense,3000000,Vay & Cho vay,Liabilities - Repay debt,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-11,expense,20000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-11,expense,103402,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-11,expense,5000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-11,expense,12000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-11,income,1000000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-11,expense,448400,Mua sắm,Expenses - Shopping/Entertainment,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-11,expense,25000000,Chuyển khoản nội bộ,Assets - Between Accounts,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-11,income,25000000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-11,expense,22000000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-11,income,22000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-11,expense,1000000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-12,expense,24000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-12,expense,20000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-12,expense,15000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-12,expense,37405,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-13,expense,15000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-13,expense,52000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-13,expense,120000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-13,expense,80000,Di chuyển,Expenses - Transportation,Cash,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-14,expense,60000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-14,expense,45000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-14,expense,45000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-14,expense,90000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-14,expense,766024,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-14,expense,14000000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-14,expense,503000,Di chuyển,Expenses - Transportation,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-14,expense,25000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-14,income,14000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-15,expense,55000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-15,expense,57000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-15,expense,112000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-15,expense,41000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-15,income,9000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-15,expense,9000000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-15,expense,195000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-16,expense,15000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-16,expense,50702,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-16,expense,12000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-16,expense,75000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-16,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-16,expense,82000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-17,expense,45000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-17,expense,60000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-17,expense,115000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-17,expense,2000000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-17,income,2000000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-17,expense,2000000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-17,income,2000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-18,expense,181440,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-18,income,100000,Khác,Expenses - Untitled,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-18,income,50000,Khác,Expenses - Untitled,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-19,income,100000,Khác,Expenses - Untitled,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-19,income,200000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-19,expense,12000000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-19,income,50000,Khác,Expenses - Untitled,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-19,expense,400000,Khác,Expenses - Untitled,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-19,expense,65000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-19,expense,70000,Di chuyển,Expenses - Transportation,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-19,income,50000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-19,expense,103000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-19,expense,37000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-19,expense,125000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-19,expense,200000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-20,expense,60000,Di chuyển,Expenses - Transportation,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-20,expense,51324,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-20,expense,70000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-20,expense,45000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-20,expense,48600,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-20,expense,10000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-20,expense,15000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-21,expense,73500,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-21,expense,290000,Mua sắm,Expenses - Shopping/Entertainment,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-21,income,2000000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-21,expense,2000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-21,expense,185000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-21,income,100000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-21,expense,25000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-21,expense,35000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-21,expense,20000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-21,expense,22000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-22,expense,45000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-22,expense,32000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-22,expense,298000,Mua sắm,Expenses - Shopping/Entertainment,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-22,expense,98000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-22,expense,30000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-22,income,50000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-22,expense,50000,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-22,income,42,Khác,Assets - Others,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-22,expense,135000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-22,expense,58500,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-23,expense,2000000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-23,income,2000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-24,income,29,Khác,Assets - Others,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-25,expense,32000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-26,expense,570000,Mua sắm,Expenses - Shopping/Entertainment,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-26,income,3000000,Vay & Cho vay,Equity - Collect debt,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-26,expense,2500000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-26,expense,777600,Mua sắm,Expenses - Shopping/Entertainment,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-26,expense,25000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-26,income,2500000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-26,expense,77700,Mua sắm,Expenses - Shopping/Entertainment,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-27,expense,30000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-27,expense,3200000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-27,expense,80000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-27,expense,26000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-27,income,2448400,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-27,expense,2448400,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-27,income,40000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-28,income,17,Khác,Assets - Others,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-28,income,33963,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-28,expense,33963,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-28,expense,70000,Di chuyển,Expenses - Transportation,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-28,expense,74000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-28,expense,40000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-30,expense,18000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-11-30,expense,110000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-01,expense,30000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-01,income,464100,Khác,Assets - Others,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-01,income,15364200,Lương,Income - Salary,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-02,expense,45000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-02,expense,15000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-02,expense,21000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-03,income,5000000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-03,expense,5000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-03,expense,42000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-03,expense,30000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-03,expense,15000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-03,income,300000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-03,expense,410949,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-03,expense,434100,Chuyển khoản nội bộ,Assets - Between Accounts,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-03,expense,450730,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-03,income,49317,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-03,income,434100,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-03,expense,49317,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-03,expense,30000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-04,expense,130000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-04,expense,12000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-04,expense,50000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-04,expense,50000,Di chuyển,Expenses - Transportation,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-04,expense,120000,Mua sắm,Expenses - Shopping/Entertainment,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-04,expense,20000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-05,expense,578000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-05,expense,25000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-05,expense,120000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-05,expense,100000,Nhà cửa,Expenses - Mobile,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-05,expense,182000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-05,expense,500000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-05,expense,83000,Mua sắm,Expenses - Shopping/Entertainment,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-05,expense,60000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-05,expense,50000,Di chuyển,Expenses - Transportation,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-05,income,500000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-06,expense,90000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-06,expense,150000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-06,expense,499500,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-06,expense,450000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-07,expense,3070000,Nhà cửa,Expenses - Rent-housing,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-07,expense,212000,Nhà cửa,Expenses - Electricity,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-07,expense,70000,Nhà cửa,Expenses - Water,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-07,income,3500000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-07,expense,28000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-07,expense,45000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-07,expense,70000,Di chuyển,Expenses - Transportation,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-07,expense,15000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-07,expense,3500000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-08,expense,10000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-08,expense,60000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-08,expense,80000,Sức khỏe,Expenses - Healthcare,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-08,expense,100000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-08,income,2000000,Vay & Cho vay,Liabilities - Collect debt,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-08,income,80000,Ăn uống,Assets - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-09,expense,60000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-09,expense,10000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-09,expense,1737090,Du lịch,Expenses - Travel,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-09,expense,70619,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-09,expense,139000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-10,expense,125000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-10,expense,79399,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-10,expense,15000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-10,expense,12000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-11,expense,20000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-11,expense,12000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-11,expense,10000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-11,expense,25000,Ăn uống,Expenses - Foods&Drinks,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-12,expense,50000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-12,expense,30000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-12,expense,45000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-13,expense,80000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-13,expense,25000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-13,expense,40000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-13,expense,60000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-13,expense,729527,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-14,expense,28000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-15,expense,70000,Di chuyển,Expenses - Transportation,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-15,expense,169000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-16,income,15000,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-16,expense,35000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-16,expense,44100,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-16,expense,10000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-16,expense,29500,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-16,expense,15000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-16,expense,3000000,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-16,income,3431430,Chuyển khoản nội bộ,Assets - Between Accounts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-16,expense,3431430,Chuyển khoản nội bộ,Assets - Between Accounts,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-16,expense,80000,Ăn uống,Expenses - Foods&Drinks,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-16,expense,70000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-16,expense,15000,Khác,Expenses - Untitled,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-16,income,3000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-17,expense,12000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-17,expense,170000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-17,expense,129000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-18,expense,1000000,Vay & Cho vay,Liabilities - Borrow money,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-18,income,2000000,Vay & Cho vay,Liabilities - Lend money,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-18,expense,35000,Ăn uống,Expenses - Foods&Drinks,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-19,expense,227000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-19,expense,115000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-19,expense,120000,Du lịch,Expenses - Travel,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-19,expense,26000000,Chuyển khoản nội bộ,Assets - Between Accounts,TCBS,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-19,expense,5000,Du lịch,Expenses - Travel,TP Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-19,expense,400000,Quà tặng,Expenses - Gifts,Techcombank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
+2026-12-20,income,11,Khác,Assets - Others,MB Bank,7d8d5af6-66d2-477a-8e5d-fcc576d1dda4
